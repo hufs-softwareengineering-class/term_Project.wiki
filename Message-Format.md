@@ -11,7 +11,7 @@ put | light | temper | window| NULL
 -------
 schema | message |
 -----|-----|
-mode | %s (automode, preventionmode)
+mode | %s ( prevention mode value(0 or 1))
 time | %d/%d, (roomnumber, set value) 
 light |%d/%d, (roomnumber, set value) 
 temper |%d/%d, (roomnumber, set value) 
